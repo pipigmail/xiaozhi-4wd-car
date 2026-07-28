@@ -1,0 +1,16 @@
+# ESP32-CAM server default config
+CONFIG_ESP_MAIN_TASK_STACK_SIZE=8192
+CONFIG_PARTITION_TABLE_SINGLE_APP=y
+
+# PSRAM (AI-Thinker ESP32-CAM has 4MB PSRAM, needed for VGA frame buffers)
+CONFIG_SPIRAM=y
+CONFIG_SPIRAM_USE_MALLOC=y
+CONFIG_SPIRAM_TYPE_AUTO=y
+CONFIG_SPIRAM_SIZE=-1
+
+# Larger task watchdog grace for camera/httpd
+CONFIG_ESP_TASK_WDT_TIMEOUT_S=15
+
+# Disable classic bt to save memory
+CONFIG_BT_ENABLED=n
+CONFIG_BT_NIMBLE_ENABLED=n

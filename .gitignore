@@ -1,0 +1,25 @@
+# ESP-IDF generated files and downloaded dependencies
+**/build/
+**/managed_components/
+**/sdkconfig
+**/sdkconfig.old
+**/dependencies.lock.*
+
+# Local network credentials
+**/wifi_config.h
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Build outputs and local backups
+*.bin
+*.elf
+*.map
+*.uf2
+*.bak
+*.log
+__pycache__/
+*.pyc
